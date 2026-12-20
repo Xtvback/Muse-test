@@ -21,6 +21,7 @@
   .card a:hover{text-decoration:underline}
   footer{margin-top:44px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
   .repos{margin-top:36px}.repos h2{margin:0 0 8px;font-size:26px}.repos p{margin:0;color:var(--muted);line-height:1.55}.repo-grid{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:10px}.repo-grid a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--accent2);text-decoration:none;overflow-wrap:anywhere}.repo-grid a:hover,.repo-grid a:focus-visible{border-color:var(--accent2);text-decoration:underline}.repo-grid a span{color:var(--muted);flex-shrink:0}
+  .usage{margin-top:42px}.usage h2{margin:0 0 8px;font-size:26px}.usage>p{margin:0;color:var(--muted);line-height:1.55}.usage-table{width:100%;border-collapse:collapse;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}.usage-table th,.usage-table td{text-align:left;padding:13px 15px;border-bottom:1px solid var(--line);vertical-align:top}.usage-table th{color:var(--muted);font-size:13px;font-weight:600}.usage-table tr:last-child td{border-bottom:0}.usage-note{margin-top:12px!important;font-size:13px}
 </style>
 </head>
 <body>
@@ -80,6 +81,22 @@
       <li><a href="https://github.com/Xtvback/uslords-ocean-experiment" target="_blank" rel="noopener noreferrer">uslords-ocean-experiment<span aria-hidden="true">↗</span></a></li>
       <li><a href="https://github.com/Xtvback/uslords-one-line" target="_blank" rel="noopener noreferrer">uslords-one-line<span aria-hidden="true">↗</span></a></li>
     </ul>
+  </section>
+
+  <section class="usage" aria-labelledby="usage-title">
+    <h2 id="usage-title">Testes de consumo</h2>
+    <p>Observações feitas pelo André ao usar plugins ligados ao ChatGPT.</p>
+    <table class="usage-table">
+      <thead><tr><th>Modelo</th><th>Tarefa</th><th>Quota observada</th></tr></thead>
+      <tbody>
+        <tr><td>6.2 Sol Médio</td><td>Atualização do site pelo GitHub, com 27 links</td><td>3% consumidos</td></tr>
+        <tr><td>6.2 Sol Médio</td><td>Guardar o registo na Google Drive</td><td>1% consumido</td></tr>
+        <tr><td>6.2 Sol Instant</td><td>Ler o registo na Drive</td><td>96% antes e depois</td></tr>
+        <tr><td>6.3 Astra Leve</td><td>Atualizar o registo na Drive</td><td>96% antes e 90% depois</td></tr>
+        <tr><td>6 Luna Médio</td><td>Atualizar o registo na Drive</td><td>90% antes e depois</td></tr>
+      </tbody>
+    </table>
+    <p class="usage-note">Medições observadas na conta. Podem incluir o custo da interação completa e não representam uma tarifa fixa por operação.</p>
   </section>
 
   <footer>Criado a 20 de dezembro de 2026 · Muse from Meta, a pedido do André</footer>
